@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-11-27T13:03:20+00:00",
+ "generated": "2026-11-28T13:04:14+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 101.85,
-   "score": 56,
+   "merit": 107.14,
+   "score": 57,
    "stats": {
-    "merged": 163,
-    "opened": 10,
+    "merged": 179,
+    "opened": 17,
     "issues": 18,
-    "hours": 180.5
+    "hours": 189.0
    },
    "series": [
     {
@@ -464,6 +464,11 @@
      "date": "2026-11-26",
      "value": 66,
      "weight": 5.57
+    },
+    {
+     "date": "2026-11-27",
+     "value": 62,
+     "weight": 8.53
     }
    ],
    "generation": 1422
@@ -794,13 +799,13 @@
    "name": "Aydin Senkut",
    "status": "alive",
    "born": "2026-11-25",
-   "merit": 1.52,
+   "merit": 3.51,
    "score": 70,
    "stats": {
-    "merged": 2,
-    "opened": 2,
-    "issues": 0,
-    "hours": 2.2
+    "merged": 8,
+    "opened": 4,
+    "issues": 1,
+    "hours": 5.0
    },
    "series": [
     {
@@ -812,6 +817,11 @@
      "date": "2026-11-26",
      "value": 67,
      "weight": 1.95
+    },
+    {
+     "date": "2026-11-27",
+     "value": 70,
+     "weight": 2.85
     }
    ],
    "generation": 1
@@ -844,13 +854,13 @@
    "name": "Ben Horowitz",
    "status": "alive",
    "born": "2026-11-25",
-   "merit": 2.04,
-   "score": 80,
+   "merit": 7.43,
+   "score": 69,
    "stats": {
-    "merged": 3,
+    "merged": 10,
     "opened": 0,
-    "issues": 1,
-    "hours": 2.6
+    "issues": 4,
+    "hours": 10.7
    },
    "series": [
     {
@@ -862,6 +872,11 @@
      "date": "2026-11-26",
      "value": 73,
      "weight": 0.93
+    },
+    {
+     "date": "2026-11-27",
+     "value": 66,
+     "weight": 8.17
     }
    ],
    "generation": 4
@@ -5065,19 +5080,24 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-26",
-   "merit": 0.56,
-   "score": 47,
+   "merit": 3.04,
+   "score": 45,
    "stats": {
     "merged": 0,
     "opened": 0,
     "issues": 0,
-    "hours": 1.2
+    "hours": 6.8
    },
    "series": [
     {
      "date": "2026-11-26",
      "value": 47,
      "weight": 1.2
+    },
+    {
+     "date": "2026-11-27",
+     "value": 44,
+     "weight": 5.63
     }
    ],
    "generation": 2455
@@ -5567,13 +5587,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-10-29",
-   "merit": 13.93,
+   "merit": 14.41,
    "score": 68,
    "stats": {
-    "merged": 55,
+    "merged": 58,
     "opened": 4,
     "issues": 0,
-    "hours": 20.6
+    "hours": 21.2
    },
    "series": [
     {
@@ -5650,6 +5670,11 @@
      "date": "2026-11-26",
      "value": 60,
      "weight": 0.08
+    },
+    {
+     "date": "2026-11-27",
+     "value": 76,
+     "weight": 0.63
     }
    ],
    "generation": 1245
@@ -6063,7 +6088,7 @@
   {
    "id": "Unnamed #1247",
    "name": "Unnamed",
-   "status": "ended",
+   "status": "alive",
    "born": "2026-10-30",
    "merit": 0.46,
    "score": 31,
@@ -6095,7 +6120,6 @@
      "weight": 0.0
     }
    ],
-   "ended": "2026-11-05",
    "generation": 1247
   },
   {
@@ -43681,6 +43705,29 @@
    "generation": 260
   },
   {
+   "id": "Unnamed #2459",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-11-27",
+   "merit": 0.03,
+   "score": 36,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-11-27",
+     "value": 36,
+     "weight": 0.08
+    }
+   ],
+   "ended": "2026-11-27",
+   "generation": 2459
+  },
+  {
    "id": "Unnamed #261",
    "name": "Unnamed",
    "status": "ended",
@@ -63293,6 +63340,28 @@
    ],
    "ended": "2026-10-30",
    "generation": 1303
+  },
+  {
+   "id": "Unnamed #2460",
+   "name": "Unnamed",
+   "status": "alive",
+   "born": "2026-11-27",
+   "merit": 0.01,
+   "score": 44,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-11-27",
+     "value": 44,
+     "weight": 0.02
+    }
+   ],
+   "generation": 2460
   },
   {
    "id": "Unnamed #11",
