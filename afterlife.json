@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-11-29T13:03:24+00:00",
+ "generated": "2026-11-30T13:04:22+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 110.19,
+   "merit": 112.39,
    "score": 57,
    "stats": {
-    "merged": 187,
+    "merged": 188,
     "opened": 17,
     "issues": 20,
-    "hours": 193.4
+    "hours": 198.3
    },
    "series": [
     {
@@ -474,6 +474,11 @@
      "date": "2026-11-28",
      "value": 69,
      "weight": 4.43
+    },
+    {
+     "date": "2026-11-29",
+     "value": 45,
+     "weight": 4.88
     }
    ],
    "generation": 1422
@@ -804,13 +809,13 @@
    "name": "Aydin Senkut",
    "status": "alive",
    "born": "2026-11-25",
-   "merit": 5.35,
-   "score": 71,
+   "merit": 9.33,
+   "score": 68,
    "stats": {
-    "merged": 13,
+    "merged": 17,
     "opened": 5,
-    "issues": 2,
-    "hours": 7.5
+    "issues": 4,
+    "hours": 13.7
    },
    "series": [
     {
@@ -832,6 +837,11 @@
      "date": "2026-11-28",
      "value": 73,
      "weight": 2.52
+    },
+    {
+     "date": "2026-11-29",
+     "value": 65,
+     "weight": 6.12
     }
    ],
    "generation": 1
@@ -864,13 +874,13 @@
    "name": "Ben Horowitz",
    "status": "alive",
    "born": "2026-11-25",
-   "merit": 7.43,
-   "score": 69,
+   "merit": 13.41,
+   "score": 68,
    "stats": {
-    "merged": 10,
-    "opened": 0,
-    "issues": 4,
-    "hours": 10.7
+    "merged": 24,
+    "opened": 2,
+    "issues": 7,
+    "hours": 19.6
    },
    "series": [
     {
@@ -887,6 +897,11 @@
      "date": "2026-11-27",
      "value": 66,
      "weight": 8.17
+    },
+    {
+     "date": "2026-11-29",
+     "value": 67,
+     "weight": 8.93
     }
    ],
    "generation": 4
@@ -5090,13 +5105,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-26",
-   "merit": 5.25,
+   "merit": 5.32,
    "score": 48,
    "stats": {
     "merged": 3,
     "opened": 0,
     "issues": 0,
-    "hours": 10.8
+    "hours": 11.0
    },
    "series": [
     {
@@ -5113,6 +5128,11 @@
      "date": "2026-11-28",
      "value": 55,
      "weight": 4.02
+    },
+    {
+     "date": "2026-11-29",
+     "value": 45,
+     "weight": 0.15
     }
    ],
    "generation": 2455
@@ -5602,13 +5622,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-10-29",
-   "merit": 16.16,
+   "merit": 16.55,
    "score": 66,
    "stats": {
-    "merged": 61,
-    "opened": 8,
+    "merged": 63,
+    "opened": 10,
     "issues": 0,
-    "hours": 24.6
+    "hours": 25.1
    },
    "series": [
     {
@@ -5695,6 +5715,11 @@
      "date": "2026-11-28",
      "value": 53,
      "weight": 3.3
+    },
+    {
+     "date": "2026-11-29",
+     "value": 75,
+     "weight": 0.53
     }
    ],
    "generation": 1245
@@ -6770,7 +6795,7 @@
    "name": "Sameer Gandhi",
    "status": "alive",
    "born": "2026-11-19",
-   "merit": 5.34,
+   "merit": 5.36,
    "score": 64,
    "stats": {
     "merged": 16,
@@ -6813,6 +6838,11 @@
      "date": "2026-11-28",
      "value": 56,
      "weight": 0.4
+    },
+    {
+     "date": "2026-11-29",
+     "value": 53,
+     "weight": 0.03
     }
    ],
    "generation": 2
@@ -43797,6 +43827,29 @@
    ],
    "ended": "2026-11-28",
    "generation": 2462
+  },
+  {
+   "id": "Unnamed #2463",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-11-29",
+   "merit": 0.03,
+   "score": 36,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-11-29",
+     "value": 36,
+     "weight": 0.08
+    }
+   ],
+   "ended": "2026-11-29",
+   "generation": 2463
   },
   {
    "id": "Unnamed #261",
