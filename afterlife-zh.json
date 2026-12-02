@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-01T13:04:08+00:00",
+ "generated": "2026-12-02T13:03:39+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 115.6,
+   "merit": 117.32,
    "score": 57,
    "stats": {
     "merged": 191,
     "opened": 17,
-    "issues": 21,
-    "hours": 204.4
+    "issues": 26,
+    "hours": 206.8
    },
    "series": [
     {
@@ -484,9 +484,36 @@
      "date": "2026-11-30",
      "value": 53,
      "weight": 6.05
+    },
+    {
+     "date": "2026-12-01",
+     "value": 72,
+     "weight": 2.4
     }
    ],
    "generation": 1
+  },
+  {
+   "id": "文聘 #7",
+   "name": "文聘",
+   "status": "alive",
+   "born": "2026-12-01",
+   "merit": 0.63,
+   "score": 69,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.9
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 69,
+     "weight": 0.92
+    }
+   ],
+   "generation": 7
   },
   {
    "id": "李靖 #1",
@@ -812,7 +839,7 @@
   {
    "id": "司马错 #7",
    "name": "司马错",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-25",
    "merit": 13.08,
    "score": 60,
@@ -854,6 +881,7 @@
      "weight": 7.98
     }
    ],
+   "ended": "2026-11-30",
    "generation": 7
   },
   {
@@ -882,7 +910,7 @@
   {
    "id": "毕再遇 #4",
    "name": "毕再遇",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-25",
    "merit": 19.57,
    "score": 68,
@@ -919,6 +947,7 @@
      "weight": 9.33
     }
    ],
+   "ended": "2026-11-30",
    "generation": 4
   },
   {
@@ -3052,7 +3081,7 @@
   {
    "id": "陆逊 #1",
    "name": "陆逊",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-05",
    "merit": 7.39,
    "score": 67,
@@ -3139,6 +3168,7 @@
      "weight": 0.1
     }
    ],
+   "ended": "2026-11-25",
    "generation": 1
   },
   {
@@ -3667,6 +3697,28 @@
    ],
    "ended": "2026-11-06",
    "generation": 1
+  },
+  {
+   "id": "程普 #6",
+   "name": "程普",
+   "status": "alive",
+   "born": "2026-12-01",
+   "merit": 0.43,
+   "score": 82,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.5
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 82,
+     "weight": 0.52
+    }
+   ],
+   "generation": 6
   },
   {
    "id": "程普 #1",
@@ -5141,15 +5193,15 @@
   {
    "id": "程务挺 #18",
    "name": "程务挺",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-26",
-   "merit": 7.66,
-   "score": 49,
+   "merit": 13.37,
+   "score": 62,
    "stats": {
     "merged": 3,
     "opened": 0,
     "issues": 0,
-    "hours": 15.8
+    "hours": 21.7
    },
    "series": [
     {
@@ -5176,8 +5228,14 @@
      "date": "2026-11-30",
      "value": 49,
      "weight": 4.78
+    },
+    {
+     "date": "2026-12-01",
+     "value": 96,
+     "weight": 5.95
     }
    ],
+   "ended": "2026-12-01",
    "generation": 18
   },
   {
@@ -5492,7 +5550,7 @@
   {
    "id": "彭玉麟 #1",
    "name": "彭玉麟",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-20",
    "merit": 1.61,
    "score": 74,
@@ -5509,6 +5567,7 @@
      "weight": 2.17
     }
    ],
+   "ended": "2026-11-20",
    "generation": 1
   },
   {
@@ -5663,7 +5722,7 @@
   {
    "id": "李勣 #1",
    "name": "李勣",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-29",
    "merit": 16.58,
    "score": 66,
@@ -5770,12 +5829,13 @@
      "weight": 0.05
     }
    ],
+   "ended": "2026-11-30",
    "generation": 1
   },
   {
    "id": "冯异 #1",
    "name": "冯异",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-20",
    "merit": 1.47,
    "score": 47,
@@ -5802,6 +5862,7 @@
      "weight": 0.87
     }
    ],
+   "ended": "2026-11-22",
    "generation": 1
   },
   {
@@ -6181,7 +6242,7 @@
   {
    "id": "许褚 #1",
    "name": "许褚",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-30",
    "merit": 0.46,
    "score": 31,
@@ -6213,6 +6274,7 @@
      "weight": 0.0
     }
    ],
+   "ended": "2026-11-05",
    "generation": 1
   },
   {
@@ -6843,13 +6905,13 @@
    "name": "白起",
    "status": "alive",
    "born": "2026-11-19",
-   "merit": 5.89,
-   "score": 64,
+   "merit": 7.52,
+   "score": 69,
    "stats": {
     "merged": 17,
     "opened": 2,
     "issues": 5,
-    "hours": 9.2
+    "hours": 10.9
    },
    "series": [
     {
@@ -6896,6 +6958,11 @@
      "date": "2026-11-30",
      "value": 68,
      "weight": 0.78
+    },
+    {
+     "date": "2026-12-01",
+     "value": 97,
+     "weight": 1.68
     }
    ],
    "generation": 2
@@ -7045,7 +7112,7 @@
   {
    "id": "张须陀 #18",
    "name": "张须陀",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-21",
    "merit": 0.71,
    "score": 63,
@@ -7077,6 +7144,7 @@
      "weight": 0.18
     }
    ],
+   "ended": "2026-11-24",
    "generation": 18
   },
   {
@@ -43951,6 +44019,97 @@
    "generation": 18
   },
   {
+   "id": "石雄 #18",
+   "name": "石雄",
+   "status": "ended",
+   "born": "2026-12-01",
+   "merit": 0.05,
+   "score": 68,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 68,
+     "weight": 0.07
+    }
+   ],
+   "ended": "2026-12-01",
+   "generation": 18
+  },
+  {
+   "id": "王彦章 #18",
+   "name": "王彦章",
+   "status": "ended",
+   "born": "2026-12-01",
+   "merit": 0.02,
+   "score": 83,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 83,
+     "weight": 0.03
+    }
+   ],
+   "ended": "2026-12-01",
+   "generation": 18
+  },
+  {
+   "id": "周德威 #18",
+   "name": "周德威",
+   "status": "ended",
+   "born": "2026-12-01",
+   "merit": 0.02,
+   "score": 83,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 83,
+     "weight": 0.02
+    }
+   ],
+   "ended": "2026-12-01",
+   "generation": 18
+  },
+  {
+   "id": "张议潮 #18",
+   "name": "张议潮",
+   "status": "alive",
+   "born": "2026-12-01",
+   "merit": 0.04,
+   "score": 86,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-01",
+     "value": 86,
+     "weight": 0.05
+    }
+   ],
+   "generation": 18
+  },
+  {
    "id": "史可法 #2",
    "name": "史可法",
    "status": "ended",
@@ -63567,7 +63726,7 @@
   {
    "id": "郭元振 #18",
    "name": "郭元振",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-27",
    "merit": 0.01,
    "score": 44,
@@ -63584,6 +63743,7 @@
      "weight": 0.02
     }
    ],
+   "ended": "2026-11-27",
    "generation": 18
   },
   {
