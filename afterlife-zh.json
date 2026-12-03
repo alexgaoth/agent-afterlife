@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-02T13:03:39+00:00",
+ "generated": "2026-12-03T13:04:58+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 117.32,
+   "merit": 119.23,
    "score": 57,
    "stats": {
-    "merged": 191,
+    "merged": 192,
     "opened": 17,
-    "issues": 26,
-    "hours": 206.8
+    "issues": 31,
+    "hours": 209.6
    },
    "series": [
     {
@@ -489,6 +489,11 @@
      "date": "2026-12-01",
      "value": 72,
      "weight": 2.4
+    },
+    {
+     "date": "2026-12-02",
+     "value": 69,
+     "weight": 2.77
     }
    ],
    "generation": 1
@@ -498,19 +503,24 @@
    "name": "文聘",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 0.63,
-   "score": 69,
+   "merit": 1.32,
+   "score": 72,
    "stats": {
-    "merged": 0,
+    "merged": 3,
     "opened": 0,
     "issues": 0,
-    "hours": 0.9
+    "hours": 1.9
    },
    "series": [
     {
      "date": "2026-12-01",
      "value": 69,
      "weight": 0.92
+    },
+    {
+     "date": "2026-12-02",
+     "value": 74,
+     "weight": 0.93
     }
    ],
    "generation": 7
@@ -812,6 +822,28 @@
    ],
    "ended": "2026-11-02",
    "generation": 3
+  },
+  {
+   "id": "朱桓 #5",
+   "name": "朱桓",
+   "status": "alive",
+   "born": "2026-12-02",
+   "merit": 1.69,
+   "score": 62,
+   "stats": {
+    "merged": 4,
+    "opened": 2,
+    "issues": 2,
+    "hours": 2.7
+   },
+   "series": [
+    {
+     "date": "2026-12-02",
+     "value": 62,
+     "weight": 2.72
+    }
+   ],
+   "generation": 5
   },
   {
    "id": "张宪 #1",
@@ -44131,6 +44163,29 @@
    ],
    "ended": "2026-10-16",
    "generation": 2
+  },
+  {
+   "id": "李存孝 #18",
+   "name": "李存孝",
+   "status": "ended",
+   "born": "2026-12-02",
+   "merit": 0.03,
+   "score": 36,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-02",
+     "value": 36,
+     "weight": 0.08
+    }
+   ],
+   "ended": "2026-12-02",
+   "generation": 18
   },
   {
    "id": "耿炳文 #1",
