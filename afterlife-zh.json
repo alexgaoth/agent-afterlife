@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-06T13:04:48+00:00",
+ "generated": "2026-12-07T13:02:45+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 137.8,
+   "merit": 146.89,
    "score": 57,
    "stats": {
-    "merged": 243,
+    "merged": 245,
     "opened": 18,
-    "issues": 37,
-    "hours": 240.7
+    "issues": 39,
+    "hours": 258.9
    },
    "series": [
     {
@@ -509,6 +509,11 @@
      "date": "2026-12-05",
      "value": 69,
      "weight": 13.32
+    },
+    {
+     "date": "2026-12-06",
+     "value": 50,
+     "weight": 18.18
     }
    ],
    "generation": 1
@@ -518,13 +523,13 @@
    "name": "文聘",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 4.51,
+   "merit": 4.76,
    "score": 65,
    "stats": {
-    "merged": 10,
+    "merged": 11,
     "opened": 1,
-    "issues": 4,
-    "hours": 7.0
+    "issues": 5,
+    "hours": 7.3
    },
    "series": [
     {
@@ -546,6 +551,11 @@
      "date": "2026-12-05",
      "value": 50,
      "weight": 0.7
+    },
+    {
+     "date": "2026-12-06",
+     "value": 75,
+     "weight": 0.33
     }
    ],
    "generation": 7
@@ -853,13 +863,13 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 10.89,
+   "merit": 17.24,
    "score": 66,
    "stats": {
-    "merged": 20,
+    "merged": 30,
     "opened": 3,
-    "issues": 9,
-    "hours": 16.6
+    "issues": 16,
+    "hours": 26.1
    },
    "series": [
     {
@@ -881,6 +891,11 @@
      "date": "2026-12-05",
      "value": 65,
      "weight": 3.83
+    },
+    {
+     "date": "2026-12-06",
+     "value": 67,
+     "weight": 9.48
     }
    ],
    "generation": 5
@@ -3775,13 +3790,13 @@
    "name": "程普",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 4.83,
-   "score": 70,
+   "merit": 7.85,
+   "score": 69,
    "stats": {
-    "merged": 14,
+    "merged": 23,
     "opened": 4,
-    "issues": 2,
-    "hours": 6.9
+    "issues": 4,
+    "hours": 11.3
    },
    "series": [
     {
@@ -3803,6 +3818,11 @@
      "date": "2026-12-05",
      "value": 64,
      "weight": 2.05
+    },
+    {
+     "date": "2026-12-06",
+     "value": 69,
+     "weight": 4.38
     }
    ],
    "generation": 6
@@ -5280,12 +5300,12 @@
   {
    "id": "程务挺 #18",
    "name": "程务挺",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-26",
-   "merit": 32.4,
+   "merit": 32.41,
    "score": 63,
    "stats": {
-    "merged": 60,
+    "merged": 62,
     "opened": 2,
     "issues": 0,
     "hours": 51.8
@@ -5335,8 +5355,14 @@
      "date": "2026-12-05",
      "value": 69,
      "weight": 6.83
+    },
+    {
+     "date": "2026-12-06",
+     "value": 64,
+     "weight": 0.02
     }
    ],
+   "ended": "2026-12-06",
    "generation": 18
   },
   {
@@ -5825,13 +5851,13 @@
    "name": "李勣",
    "status": "alive",
    "born": "2026-10-29",
-   "merit": 16.58,
+   "merit": 16.62,
    "score": 66,
    "stats": {
     "merged": 64,
     "opened": 10,
     "issues": 0,
-    "hours": 25.1
+    "hours": 25.2
    },
    "series": [
     {
@@ -5928,6 +5954,11 @@
      "date": "2026-11-30",
      "value": 60,
      "weight": 0.05
+    },
+    {
+     "date": "2026-12-06",
+     "value": 46,
+     "weight": 0.07
     }
    ],
    "generation": 1
@@ -6138,13 +6169,13 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-03",
-   "merit": 10.2,
-   "score": 63,
+   "merit": 19.16,
+   "score": 67,
    "stats": {
-    "merged": 22,
+    "merged": 44,
     "opened": 2,
-    "issues": 4,
-    "hours": 16.1
+    "issues": 6,
+    "hours": 28.8
    },
    "series": [
     {
@@ -6156,6 +6187,11 @@
      "date": "2026-12-05",
      "value": 66,
      "weight": 10.43
+    },
+    {
+     "date": "2026-12-06",
+     "value": 71,
+     "weight": 12.62
     }
    ],
    "generation": 6
@@ -6369,7 +6405,7 @@
   {
    "id": "许褚 #1",
    "name": "许褚",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-30",
    "merit": 0.46,
    "score": 31,
@@ -6401,6 +6437,7 @@
      "weight": 0.0
     }
    ],
+   "ended": "2026-11-05",
    "generation": 1
   },
   {
@@ -7031,13 +7068,13 @@
    "name": "白起",
    "status": "alive",
    "born": "2026-11-19",
-   "merit": 10.19,
-   "score": 64,
+   "merit": 16.09,
+   "score": 65,
    "stats": {
-    "merged": 19,
-    "opened": 2,
-    "issues": 7,
-    "hours": 15.9
+    "merged": 27,
+    "opened": 3,
+    "issues": 9,
+    "hours": 24.9
    },
    "series": [
     {
@@ -7099,6 +7136,11 @@
      "date": "2026-12-05",
      "value": 51,
      "weight": 0.47
+    },
+    {
+     "date": "2026-12-06",
+     "value": 66,
+     "weight": 8.95
     }
    ],
    "generation": 2
@@ -44427,6 +44469,29 @@
     }
    ],
    "ended": "2026-12-05",
+   "generation": 18
+  },
+  {
+   "id": "岳云 #18",
+   "name": "岳云",
+   "status": "ended",
+   "born": "2026-12-06",
+   "merit": 0.04,
+   "score": 37,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-06",
+     "value": 37,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-06",
    "generation": 18
   },
   {
