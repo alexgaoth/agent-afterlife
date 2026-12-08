@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-07T13:02:45+00:00",
+ "generated": "2026-12-08T13:03:15+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 146.89,
+   "merit": 150.86,
    "score": 57,
    "stats": {
     "merged": 245,
     "opened": 18,
-    "issues": 39,
-    "hours": 258.9
+    "issues": 40,
+    "hours": 265.7
    },
    "series": [
     {
@@ -514,6 +514,11 @@
      "date": "2026-12-06",
      "value": 50,
      "weight": 18.18
+    },
+    {
+     "date": "2026-12-07",
+     "value": 58,
+     "weight": 6.85
     }
    ],
    "generation": 1
@@ -863,13 +868,13 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 17.24,
-   "score": 66,
+   "merit": 21.51,
+   "score": 68,
    "stats": {
-    "merged": 30,
-    "opened": 3,
-    "issues": 16,
-    "hours": 26.1
+    "merged": 60,
+    "opened": 4,
+    "issues": 19,
+    "hours": 31.4
    },
    "series": [
     {
@@ -896,6 +901,11 @@
      "date": "2026-12-06",
      "value": 67,
      "weight": 9.48
+    },
+    {
+     "date": "2026-12-07",
+     "value": 80,
+     "weight": 5.33
     }
    ],
    "generation": 5
@@ -2832,6 +2842,29 @@
    "generation": 18
   },
   {
+   "id": "刘子羽 #18",
+   "name": "刘子羽",
+   "status": "ended",
+   "born": "2026-12-07",
+   "merit": 0.01,
+   "score": 41,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-07",
+     "value": 41,
+     "weight": 0.03
+    }
+   ],
+   "ended": "2026-12-07",
+   "generation": 18
+  },
+  {
    "id": "李晟 #1",
    "name": "李晟",
    "status": "ended",
@@ -3790,13 +3823,13 @@
    "name": "程普",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 7.85,
-   "score": 69,
+   "merit": 9.76,
+   "score": 70,
    "stats": {
-    "merged": 23,
+    "merged": 28,
     "opened": 4,
-    "issues": 4,
-    "hours": 11.3
+    "issues": 7,
+    "hours": 13.9
    },
    "series": [
     {
@@ -3823,6 +3856,11 @@
      "date": "2026-12-06",
      "value": 69,
      "weight": 4.38
+    },
+    {
+     "date": "2026-12-07",
+     "value": 74,
+     "weight": 2.58
     }
    ],
    "generation": 6
@@ -5849,7 +5887,7 @@
   {
    "id": "李勣 #1",
    "name": "李勣",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-29",
    "merit": 16.62,
    "score": 66,
@@ -5961,6 +5999,7 @@
      "weight": 0.07
     }
    ],
+   "ended": "2026-12-06",
    "generation": 1
   },
   {
@@ -6169,13 +6208,13 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-03",
-   "merit": 19.16,
+   "merit": 20.99,
    "score": 67,
    "stats": {
-    "merged": 44,
+    "merged": 46,
     "opened": 2,
-    "issues": 6,
-    "hours": 28.8
+    "issues": 9,
+    "hours": 31.4
    },
    "series": [
     {
@@ -6192,6 +6231,11 @@
      "date": "2026-12-06",
      "value": 71,
      "weight": 12.62
+    },
+    {
+     "date": "2026-12-07",
+     "value": 69,
+     "weight": 2.65
     }
    ],
    "generation": 6
@@ -7068,13 +7112,13 @@
    "name": "白起",
    "status": "alive",
    "born": "2026-11-19",
-   "merit": 16.09,
-   "score": 65,
+   "merit": 17.61,
+   "score": 64,
    "stats": {
-    "merged": 27,
+    "merged": 28,
     "opened": 3,
     "issues": 9,
-    "hours": 24.9
+    "hours": 27.3
    },
    "series": [
     {
@@ -7141,6 +7185,11 @@
      "date": "2026-12-06",
      "value": 66,
      "weight": 8.95
+    },
+    {
+     "date": "2026-12-07",
+     "value": 61,
+     "weight": 2.48
     }
    ],
    "generation": 2
@@ -44495,6 +44544,52 @@
    "generation": 18
   },
   {
+   "id": "王彦 #18",
+   "name": "王彦",
+   "status": "ended",
+   "born": "2026-12-07",
+   "merit": 0.04,
+   "score": 35,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-07",
+     "value": 35,
+     "weight": 0.12
+    }
+   ],
+   "ended": "2026-12-07",
+   "generation": 18
+  },
+  {
+   "id": "李宝 #18",
+   "name": "李宝",
+   "status": "ended",
+   "born": "2026-12-07",
+   "merit": 0.01,
+   "score": 44,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-07",
+     "value": 44,
+     "weight": 0.02
+    }
+   ],
+   "ended": "2026-12-07",
+   "generation": 18
+  },
+  {
    "id": "耿炳文 #1",
    "name": "耿炳文",
    "status": "ended",
@@ -44516,6 +44611,29 @@
    ],
    "ended": "2026-10-16",
    "generation": 1
+  },
+  {
+   "id": "魏胜 #18",
+   "name": "魏胜",
+   "status": "ended",
+   "born": "2026-12-07",
+   "merit": 0.01,
+   "score": 44,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-07",
+     "value": 44,
+     "weight": 0.02
+    }
+   ],
+   "ended": "2026-12-07",
+   "generation": 18
   },
   {
    "id": "契苾何力 #3",
