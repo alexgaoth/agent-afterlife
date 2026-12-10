@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-09T13:42:51+00:00",
+ "generated": "2026-12-10T13:04:17+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 153.73,
+   "merit": 158.6,
    "score": 57,
    "stats": {
-    "merged": 245,
+    "merged": 259,
     "opened": 18,
-    "issues": 40,
-    "hours": 271.4
+    "issues": 43,
+    "hours": 279.8
    },
    "series": [
     {
@@ -524,6 +524,11 @@
      "date": "2026-12-08",
      "value": 51,
      "weight": 5.62
+    },
+    {
+     "date": "2026-12-09",
+     "value": 58,
+     "weight": 8.4
     }
    ],
    "generation": 1422
@@ -873,13 +878,13 @@
    "name": "Asheem Chandna",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 26.24,
-   "score": 70,
+   "merit": 34.32,
+   "score": 71,
    "stats": {
-    "merged": 87,
-    "opened": 4,
+    "merged": 133,
+    "opened": 12,
     "issues": 19,
-    "hours": 37.6
+    "hours": 48.3
    },
    "series": [
     {
@@ -916,6 +921,11 @@
      "date": "2026-12-08",
      "value": 76,
      "weight": 6.23
+    },
+    {
+     "date": "2026-12-09",
+     "value": 76,
+     "weight": 10.63
     }
    ],
    "generation": 1
@@ -1656,6 +1666,28 @@
    ],
    "ended": "2026-11-04",
    "generation": 2
+  },
+  {
+   "id": "Dalton Caldwell #5",
+   "name": "Dalton Caldwell",
+   "status": "alive",
+   "born": "2026-12-09",
+   "merit": 1.53,
+   "score": 62,
+   "stats": {
+    "merged": 1,
+    "opened": 2,
+    "issues": 0,
+    "hours": 2.5
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 62,
+     "weight": 2.47
+    }
+   ],
+   "generation": 5
   },
   {
    "id": "Garry Tan #1",
@@ -3833,13 +3865,13 @@
    "name": "Jeremy Liew",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 11.57,
-   "score": 70,
+   "merit": 12.79,
+   "score": 69,
    "stats": {
-    "merged": 32,
-    "opened": 6,
+    "merged": 33,
+    "opened": 10,
     "issues": 7,
-    "hours": 16.5
+    "hours": 18.5
    },
    "series": [
     {
@@ -3876,6 +3908,11 @@
      "date": "2026-12-08",
      "value": 69,
      "weight": 2.63
+    },
+    {
+     "date": "2026-12-09",
+     "value": 61,
+     "weight": 2.0
     }
    ],
    "generation": 1
@@ -5355,13 +5392,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-26",
-   "merit": 33.84,
+   "merit": 44.8,
    "score": 63,
    "stats": {
-    "merged": 66,
-    "opened": 2,
+    "merged": 94,
+    "opened": 4,
     "issues": 0,
-    "hours": 54.0
+    "hours": 71.1
    },
    "series": [
     {
@@ -5418,6 +5455,11 @@
      "date": "2026-12-08",
      "value": 65,
      "weight": 2.2
+    },
+    {
+     "date": "2026-12-09",
+     "value": 64,
+     "weight": 17.13
     }
    ],
    "generation": 2455
@@ -5908,13 +5950,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-10-29",
-   "merit": 16.62,
+   "merit": 16.69,
    "score": 66,
    "stats": {
     "merged": 64,
     "opened": 10,
     "issues": 0,
-    "hours": 25.2
+    "hours": 25.4
    },
    "series": [
     {
@@ -6016,6 +6058,11 @@
      "date": "2026-12-06",
      "value": 46,
      "weight": 0.07
+    },
+    {
+     "date": "2026-12-09",
+     "value": 43,
+     "weight": 0.18
     }
    ],
    "generation": 1245
@@ -6226,13 +6273,13 @@
    "name": "Patrick Chase",
    "status": "alive",
    "born": "2026-12-03",
-   "merit": 24.53,
+   "merit": 25.26,
    "score": 67,
    "stats": {
-    "merged": 53,
-    "opened": 2,
+    "merged": 56,
+    "opened": 3,
     "issues": 9,
-    "hours": 36.6
+    "hours": 37.5
    },
    "series": [
     {
@@ -6259,6 +6306,11 @@
      "date": "2026-12-08",
      "value": 68,
      "weight": 5.2
+    },
+    {
+     "date": "2026-12-09",
+     "value": 80,
+     "weight": 0.92
     }
    ],
    "generation": 2
@@ -6794,9 +6846,9 @@
   {
    "id": "Unnamed #41",
    "name": "Unnamed",
-   "status": "ended",
+   "status": "alive",
    "born": "2026-10-10",
-   "merit": 13.62,
+   "merit": 13.65,
    "score": 68,
    "stats": {
     "merged": 18,
@@ -6874,9 +6926,13 @@
      "date": "2026-11-19",
      "value": 46,
      "weight": 0.3
+    },
+    {
+     "date": "2026-12-09",
+     "value": 46,
+     "weight": 0.05
     }
    ],
-   "ended": "2026-11-19",
    "generation": 41
   },
   {
@@ -44682,6 +44738,190 @@
    "generation": 2483
   },
   {
+   "id": "Unnamed #2484",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.04,
+   "score": 38,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 38,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2484
+  },
+  {
+   "id": "Unnamed #2485",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.05,
+   "score": 39,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 39,
+     "weight": 0.12
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2485
+  },
+  {
+   "id": "Unnamed #2486",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.03,
+   "score": 38,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 38,
+     "weight": 0.08
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2486
+  },
+  {
+   "id": "Unnamed #2487",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.1,
+   "score": 49,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.2
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 49,
+     "weight": 0.2
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2487
+  },
+  {
+   "id": "Unnamed #2488",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.02,
+   "score": 47,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 47,
+     "weight": 0.05
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2488
+  },
+  {
+   "id": "Unnamed #2489",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.03,
+   "score": 48,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 48,
+     "weight": 0.07
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2489
+  },
+  {
+   "id": "Unnamed #2490",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.01,
+   "score": 47,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 47,
+     "weight": 0.02
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2490
+  },
+  {
+   "id": "Unnamed #2491",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.04,
+   "score": 49,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 49,
+     "weight": 0.08
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2491
+  },
+  {
    "id": "Unnamed #263",
    "name": "Unnamed",
    "status": "ended",
@@ -44703,6 +44943,75 @@
    ],
    "ended": "2026-10-16",
    "generation": 263
+  },
+  {
+   "id": "Unnamed #2492",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.01,
+   "score": 45,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 45,
+     "weight": 0.02
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2492
+  },
+  {
+   "id": "Unnamed #2493",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.01,
+   "score": 46,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 46,
+     "weight": 0.03
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2493
+  },
+  {
+   "id": "Unnamed #2494",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-09",
+   "merit": 0.01,
+   "score": 46,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.0
+   },
+   "series": [
+    {
+     "date": "2026-12-09",
+     "value": 46,
+     "weight": 0.03
+    }
+   ],
+   "ended": "2026-12-09",
+   "generation": 2494
   },
   {
    "id": "Unnamed #264",
