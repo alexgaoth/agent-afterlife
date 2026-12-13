@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-13T13:08:57+00:00",
+ "generated": "2026-12-13T13:55:19+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,11 +336,11 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 187.51,
+   "merit": 187.64,
    "score": 57,
    "stats": {
     "merged": 290,
-    "opened": 19,
+    "opened": 20,
     "issues": 44,
     "hours": 328.6
    },
@@ -542,7 +542,7 @@
     },
     {
      "date": "2026-12-12",
-     "value": 57,
+     "value": 58,
      "weight": 12.67
     }
    ],
