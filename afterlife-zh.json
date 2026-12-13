@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-12T13:47:30+00:00",
+ "generated": "2026-12-13T13:08:57+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 180.29,
+   "merit": 187.51,
    "score": 57,
    "stats": {
-    "merged": 282,
-    "opened": 18,
-    "issues": 43,
-    "hours": 315.9
+    "merged": 290,
+    "opened": 19,
+    "issues": 44,
+    "hours": 328.6
    },
    "series": [
     {
@@ -539,6 +539,11 @@
      "date": "2026-12-11",
      "value": 58,
      "weight": 17.82
+    },
+    {
+     "date": "2026-12-12",
+     "value": 57,
+     "weight": 12.67
     }
    ],
    "generation": 1
@@ -888,13 +893,13 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 39.45,
+   "merit": 40.31,
    "score": 71,
    "stats": {
     "merged": 161,
     "opened": 12,
     "issues": 19,
-    "hours": 55.2
+    "hours": 56.7
    },
    "series": [
     {
@@ -946,6 +951,11 @@
      "date": "2026-12-11",
      "value": 61,
      "weight": 0.97
+    },
+    {
+     "date": "2026-12-12",
+     "value": 56,
+     "weight": 1.53
     }
    ],
    "generation": 5
@@ -1692,13 +1702,13 @@
    "name": "文天祥",
    "status": "alive",
    "born": "2026-12-09",
-   "merit": 3.96,
-   "score": 62,
+   "merit": 4.64,
+   "score": 63,
    "stats": {
-    "merged": 3,
+    "merged": 4,
     "opened": 2,
     "issues": 0,
-    "hours": 6.4
+    "hours": 7.4
    },
    "series": [
     {
@@ -1715,6 +1725,11 @@
      "date": "2026-12-11",
      "value": 57,
      "weight": 1.02
+    },
+    {
+     "date": "2026-12-12",
+     "value": 65,
+     "weight": 1.05
     }
    ],
    "generation": 5
@@ -5430,7 +5445,7 @@
   {
    "id": "程务挺 #18",
    "name": "程务挺",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-11-26",
    "merit": 51.87,
    "score": 64,
@@ -5512,6 +5527,7 @@
      "weight": 1.25
     }
    ],
+   "ended": "2026-12-11",
    "generation": 18
   },
   {
@@ -5998,7 +6014,7 @@
   {
    "id": "李勣 #1",
    "name": "李勣",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-29",
    "merit": 16.69,
    "score": 66,
@@ -6115,6 +6131,7 @@
      "weight": 0.18
     }
    ],
+   "ended": "2026-12-09",
    "generation": 1
   },
   {
@@ -6901,7 +6918,7 @@
   {
    "id": "邓艾 #1",
    "name": "邓艾",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-10-10",
    "merit": 14.04,
    "score": 68,
@@ -6993,6 +7010,7 @@
      "weight": 0.55
     }
    ],
+   "ended": "2026-12-10",
    "generation": 1
   },
   {
@@ -45278,6 +45296,75 @@
     }
    ],
    "ended": "2026-12-11",
+   "generation": 18
+  },
+  {
+   "id": "李成梁 #18",
+   "name": "李成梁",
+   "status": "ended",
+   "born": "2026-12-12",
+   "merit": 0.04,
+   "score": 40,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-12",
+     "value": 40,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-12",
+   "generation": 18
+  },
+  {
+   "id": "刘显 #18",
+   "name": "刘显",
+   "status": "ended",
+   "born": "2026-12-12",
+   "merit": 0.05,
+   "score": 38,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-12",
+     "value": 38,
+     "weight": 0.13
+    }
+   ],
+   "ended": "2026-12-12",
+   "generation": 18
+  },
+  {
+   "id": "麻贵 #18",
+   "name": "麻贵",
+   "status": "ended",
+   "born": "2026-12-12",
+   "merit": 0.04,
+   "score": 36,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-12",
+     "value": 36,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-12",
    "generation": 18
   },
   {
