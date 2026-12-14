@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-13T14:52:46+00:00",
+ "generated": "2026-12-14T12:38:17+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 187.64,
+   "merit": 194.26,
    "score": 57,
    "stats": {
-    "merged": 290,
+    "merged": 296,
     "opened": 20,
-    "issues": 44,
-    "hours": 328.6
+    "issues": 45,
+    "hours": 339.6
    },
    "series": [
     {
@@ -544,6 +544,11 @@
      "date": "2026-12-12",
      "value": 58,
      "weight": 12.67
+    },
+    {
+     "date": "2026-12-13",
+     "value": 60,
+     "weight": 11.03
     }
    ],
    "generation": 1422
@@ -893,13 +898,13 @@
    "name": "Asheem Chandna",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 40.31,
+   "merit": 40.72,
    "score": 71,
    "stats": {
     "merged": 161,
     "opened": 12,
     "issues": 19,
-    "hours": 56.7
+    "hours": 57.5
    },
    "series": [
     {
@@ -956,6 +961,11 @@
      "date": "2026-12-12",
      "value": 56,
      "weight": 1.53
+    },
+    {
+     "date": "2026-12-13",
+     "value": 57,
+     "weight": 0.73
     }
    ],
    "generation": 1
@@ -1702,13 +1712,13 @@
    "name": "Dalton Caldwell",
    "status": "alive",
    "born": "2026-12-09",
-   "merit": 4.64,
+   "merit": 5.27,
    "score": 63,
    "stats": {
-    "merged": 4,
+    "merged": 5,
     "opened": 2,
     "issues": 0,
-    "hours": 7.4
+    "hours": 8.4
    },
    "series": [
     {
@@ -1730,6 +1740,11 @@
      "date": "2026-12-12",
      "value": 65,
      "weight": 1.05
+    },
+    {
+     "date": "2026-12-13",
+     "value": 65,
+     "weight": 0.97
     }
    ],
    "generation": 5
@@ -45366,6 +45381,75 @@
    ],
    "ended": "2026-12-12",
    "generation": 2505
+  },
+  {
+   "id": "Unnamed #2506",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-13",
+   "merit": 0.04,
+   "score": 37,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-13",
+     "value": 37,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-13",
+   "generation": 2506
+  },
+  {
+   "id": "Unnamed #2507",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-13",
+   "merit": 0.06,
+   "score": 37,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-13",
+     "value": 37,
+     "weight": 0.15
+    }
+   ],
+   "ended": "2026-12-13",
+   "generation": 2507
+  },
+  {
+   "id": "Unnamed #2508",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-13",
+   "merit": 0.05,
+   "score": 35,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-13",
+     "value": 35,
+     "weight": 0.15
+    }
+   ],
+   "ended": "2026-12-13",
+   "generation": 2508
   },
   {
    "id": "Unnamed #265",
