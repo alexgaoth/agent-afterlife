@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-17T05:39:58+00:00",
+ "generated": "2026-12-17T10:50:21+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,11 +336,11 @@
    "name": "岳飞",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 210.38,
-   "score": 57,
+   "merit": 212.77,
+   "score": 58,
    "stats": {
-    "merged": 304,
-    "opened": 23,
+    "merged": 303,
+    "opened": 22,
     "issues": 46,
     "hours": 369.5
    },
@@ -562,7 +562,7 @@
     },
     {
      "date": "2026-12-16",
-     "value": 54,
+     "value": 94,
      "weight": 5.98
     }
    ],
@@ -913,11 +913,11 @@
    "name": "朱桓",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 44.7,
-   "score": 70,
+   "merit": 45.44,
+   "score": 72,
    "stats": {
-    "merged": 171,
-    "opened": 13,
+    "merged": 163,
+    "opened": 12,
     "issues": 19,
     "hours": 63.4
    },
@@ -994,7 +994,7 @@
     },
     {
      "date": "2026-12-16",
-     "value": 72,
+     "value": 92,
      "weight": 3.67
     }
    ],
@@ -1742,10 +1742,10 @@
    "name": "文天祥",
    "status": "alive",
    "born": "2026-12-09",
-   "merit": 11.42,
-   "score": 65,
+   "merit": 12.99,
+   "score": 74,
    "stats": {
-    "merged": 18,
+    "merged": 7,
     "opened": 7,
     "issues": 3,
     "hours": 17.7
@@ -1788,7 +1788,7 @@
     },
     {
      "date": "2026-12-16",
-     "value": 66,
+     "value": 90,
      "weight": 6.53
     }
    ],
@@ -45685,8 +45685,8 @@
    "name": "史可法",
    "status": "ended",
    "born": "2026-12-16",
-   "merit": 0.06,
-   "score": 38,
+   "merit": 0.11,
+   "score": 71,
    "stats": {
     "merged": 0,
     "opened": 0,
@@ -45696,7 +45696,7 @@
    "series": [
     {
      "date": "2026-12-16",
-     "value": 38,
+     "value": 71,
      "weight": 0.15
     }
    ],
@@ -45708,8 +45708,8 @@
    "name": "张煌言",
    "status": "ended",
    "born": "2026-12-16",
-   "merit": 0.04,
-   "score": 39,
+   "merit": 0.07,
+   "score": 73,
    "stats": {
     "merged": 0,
     "opened": 0,
@@ -45719,7 +45719,7 @@
    "series": [
     {
      "date": "2026-12-16",
-     "value": 39,
+     "value": 73,
      "weight": 0.1
     }
    ],
@@ -45731,8 +45731,8 @@
    "name": "李定国",
    "status": "ended",
    "born": "2026-12-16",
-   "merit": 0.05,
-   "score": 38,
+   "merit": 0.09,
+   "score": 73,
    "stats": {
     "merged": 0,
     "opened": 0,
@@ -45742,7 +45742,7 @@
    "series": [
     {
      "date": "2026-12-16",
-     "value": 38,
+     "value": 73,
      "weight": 0.12
     }
    ],
