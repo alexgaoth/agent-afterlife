@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-17T10:50:21+00:00",
+ "generated": "2026-12-18T13:09:35+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 212.77,
-   "score": 58,
+   "merit": 214.57,
+   "score": 57,
    "stats": {
-    "merged": 303,
+    "merged": 304,
     "opened": 22,
     "issues": 46,
-    "hours": 369.5
+    "hours": 373.2
    },
    "series": [
     {
@@ -564,6 +564,11 @@
      "date": "2026-12-16",
      "value": 94,
      "weight": 5.98
+    },
+    {
+     "date": "2026-12-17",
+     "value": 48,
+     "weight": 3.75
     }
    ],
    "generation": 1422
@@ -913,13 +918,13 @@
    "name": "Asheem Chandna",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 45.44,
+   "merit": 47.18,
    "score": 72,
    "stats": {
-    "merged": 163,
+    "merged": 167,
     "opened": 12,
     "issues": 19,
-    "hours": 63.4
+    "hours": 66.0
    },
    "series": [
     {
@@ -996,6 +1001,11 @@
      "date": "2026-12-16",
      "value": 92,
      "weight": 3.67
+    },
+    {
+     "date": "2026-12-17",
+     "value": 68,
+     "weight": 2.57
     }
    ],
    "generation": 1
@@ -1742,13 +1752,13 @@
    "name": "Dalton Caldwell",
    "status": "alive",
    "born": "2026-12-09",
-   "merit": 12.99,
-   "score": 74,
+   "merit": 14.62,
+   "score": 73,
    "stats": {
-    "merged": 7,
+    "merged": 11,
     "opened": 7,
     "issues": 3,
-    "hours": 17.7
+    "hours": 19.9
    },
    "series": [
     {
@@ -1790,6 +1800,11 @@
      "date": "2026-12-16",
      "value": 90,
      "weight": 6.53
+    },
+    {
+     "date": "2026-12-17",
+     "value": 71,
+     "weight": 2.3
     }
    ],
    "generation": 5
@@ -45748,6 +45763,28 @@
    ],
    "ended": "2026-12-16",
    "generation": 2518
+  },
+  {
+   "id": "Unnamed #2519",
+   "name": "Unnamed",
+   "status": "alive",
+   "born": "2026-12-17",
+   "merit": 0.04,
+   "score": 29,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-17",
+     "value": 29,
+     "weight": 0.13
+    }
+   ],
+   "generation": 2519
   },
   {
    "id": "Unnamed #266",
