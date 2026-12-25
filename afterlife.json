@@ -1,7 +1,7 @@
 {
  "schema": "agent-afterlife/1",
  "title": "Alex's fleet",
- "generated": "2026-12-24T14:10:46+00:00",
+ "generated": "2026-12-25T13:08:42+00:00",
  "metrics": [
   {
    "key": "merged",
@@ -336,13 +336,13 @@
    "name": "Unnamed",
    "status": "alive",
    "born": "2026-11-03",
-   "merit": 244.09,
+   "merit": 245.76,
    "score": 57,
    "stats": {
     "merged": 311,
     "opened": 22,
     "issues": 57,
-    "hours": 429.6
+    "hours": 432.8
    },
    "series": [
     {
@@ -599,6 +599,11 @@
      "date": "2026-12-23",
      "value": 51,
      "weight": 2.33
+    },
+    {
+     "date": "2026-12-24",
+     "value": 53,
+     "weight": 3.15
     }
    ],
    "generation": 1422
@@ -948,13 +953,13 @@
    "name": "Asheem Chandna",
    "status": "alive",
    "born": "2026-12-02",
-   "merit": 72.59,
+   "merit": 73.9,
    "score": 70,
    "stats": {
-    "merged": 220,
+    "merged": 226,
     "opened": 18,
     "issues": 29,
-    "hours": 103.4
+    "hours": 105.3
    },
    "series": [
     {
@@ -1066,6 +1071,11 @@
      "date": "2026-12-23",
      "value": 70,
      "weight": 1.38
+    },
+    {
+     "date": "2026-12-24",
+     "value": 66,
+     "weight": 1.98
     }
    ],
    "generation": 1
@@ -1812,13 +1822,13 @@
    "name": "Dalton Caldwell",
    "status": "alive",
    "born": "2026-12-09",
-   "merit": 44.07,
+   "merit": 46.47,
    "score": 71,
    "stats": {
-    "merged": 126,
+    "merged": 135,
     "opened": 10,
-    "issues": 16,
-    "hours": 61.7
+    "issues": 18,
+    "hours": 65.2
    },
    "series": [
     {
@@ -1895,6 +1905,11 @@
      "date": "2026-12-23",
      "value": 63,
      "weight": 1.3
+    },
+    {
+     "date": "2026-12-24",
+     "value": 68,
+     "weight": 3.53
     }
    ],
    "generation": 5
@@ -4121,13 +4136,13 @@
    "name": "Jeremy Liew",
    "status": "alive",
    "born": "2026-12-01",
-   "merit": 23.13,
+   "merit": 23.31,
    "score": 69,
    "stats": {
     "merged": 77,
-    "opened": 13,
+    "opened": 14,
     "issues": 11,
-    "hours": 33.5
+    "hours": 33.7
    },
    "series": [
     {
@@ -4194,6 +4209,11 @@
      "date": "2026-12-21",
      "value": 73,
      "weight": 0.78
+    },
+    {
+     "date": "2026-12-24",
+     "value": 64,
+     "weight": 0.28
     }
    ],
    "generation": 1
@@ -6572,15 +6592,15 @@
   {
    "id": "Patrick Chase #2",
    "name": "Patrick Chase",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-12-03",
-   "merit": 45.3,
+   "merit": 45.43,
    "score": 68,
    "stats": {
     "merged": 115,
     "opened": 5,
     "issues": 16,
-    "hours": 66.5
+    "hours": 66.8
    },
    "series": [
     {
@@ -6637,8 +6657,14 @@
      "date": "2026-12-21",
      "value": 74,
      "weight": 1.92
+    },
+    {
+     "date": "2026-12-24",
+     "value": 57,
+     "weight": 0.22
     }
    ],
+   "ended": "2026-12-24",
    "generation": 2
   },
   {
@@ -46429,6 +46455,75 @@
    "generation": 2539
   },
   {
+   "id": "Unnamed #2540",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-24",
+   "merit": 0.04,
+   "score": 40,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-24",
+     "value": 40,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-24",
+   "generation": 2540
+  },
+  {
+   "id": "Unnamed #2541",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-24",
+   "merit": 0.04,
+   "score": 36,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-24",
+     "value": 36,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-24",
+   "generation": 2541
+  },
+  {
+   "id": "Unnamed #2542",
+   "name": "Unnamed",
+   "status": "ended",
+   "born": "2026-12-24",
+   "merit": 0.04,
+   "score": 37,
+   "stats": {
+    "merged": 0,
+    "opened": 0,
+    "issues": 0,
+    "hours": 0.1
+   },
+   "series": [
+    {
+     "date": "2026-12-24",
+     "value": 37,
+     "weight": 0.1
+    }
+   ],
+   "ended": "2026-12-24",
+   "generation": 2542
+  },
+  {
    "id": "Unnamed #37",
    "name": "Unnamed",
    "status": "ended",
@@ -65602,15 +65697,15 @@
   {
    "id": "Viviana Faga #1",
    "name": "Viviana Faga",
-   "status": "alive",
+   "status": "ended",
    "born": "2026-12-03",
-   "merit": 19.09,
+   "merit": 19.65,
    "score": 72,
    "stats": {
-    "merged": 50,
+    "merged": 52,
     "opened": 5,
-    "issues": 13,
-    "hours": 26.7
+    "issues": 14,
+    "hours": 27.5
    },
    "series": [
     {
@@ -65642,8 +65737,14 @@
      "date": "2026-12-21",
      "value": 53,
      "weight": 0.03
+    },
+    {
+     "date": "2026-12-24",
+     "value": 71,
+     "weight": 0.78
     }
    ],
+   "ended": "2026-12-24",
    "generation": 1
   },
   {
